@@ -62,17 +62,11 @@ flowchart LR
 
 ## Screenshots
 
-<!-- Drop 2–3 screenshots into docs/screenshots/ and uncomment below -->
-<!--
-### Draft & Approve Queue (`/approvals`)
-![Approvals Queue](docs/screenshots/approvals.png)
+### Human-in-the-loop email drafting (landing page, example data)
+![KENTARON landing](docs/screenshots/landing.png)
 
-### Organization Onboarding Wizard (`/onboarding`)
-![Onboarding Wizard](docs/screenshots/onboarding.png)
-
-### Company Knowledge & AI Reply Settings (`/settings`)
-![Company Knowledge Settings](docs/screenshots/settings.png)
--->
+### Sign in
+![KENTARON sign in](docs/screenshots/login.png)
 
 ---
 
