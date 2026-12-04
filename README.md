@@ -63,10 +63,10 @@ flowchart LR
 ## Screenshots
 
 ### Human-in-the-loop email drafting (landing page, example data)
-![KENTARON landing](docs/screenshots/landing.png)
+![KENTARON landing](landing.png)
 
 ### Sign in
-![KENTARON sign in](docs/screenshots/login.png)
+![KENTARON sign in](login.png)
 
 ---
 
