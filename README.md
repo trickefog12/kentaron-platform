@@ -43,7 +43,7 @@ flowchart LR
 - Production operations include automated backup scripts and restore-drill integrity checks.
 
 ### 5. Automated Testing & CI
-- **734+ automated `pytest` tests** running in GitHub Actions CI covering multi-tenant isolation, authentication, config validation, migration idempotency, and AI reply-drafting behavior.
+- **800+ automated `pytest` tests** running in GitHub Actions CI covering multi-tenant isolation, authentication, config validation, migration idempotency, and AI reply-drafting behavior.
 
 ---
 
@@ -56,7 +56,7 @@ flowchart LR
 | **Frontend** | Next.js 16, React 19, TypeScript, Tailwind CSS v4, Framer Motion |
 | **Auth & Security** | PyJWT, Argon2 (`pwdlib`), `cryptography`, Caddy security headers |
 | **Infrastructure** | Docker, Docker Compose, Caddy (automatic TLS), SQLite / PostgreSQL-ready |
-| **Quality & CI** | Pytest (734+ tests), GitHub Actions, ESLint |
+| **Quality & CI** | Pytest (800+ tests), GitHub Actions, ESLint |
 
 ---
 
