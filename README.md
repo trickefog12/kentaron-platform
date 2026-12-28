@@ -1,6 +1,6 @@
 # KENTARON — Multi-Tenant AI Workforce Platform
 
-KENTARON is a multi-tenant B2B AI SaaS platform built to automate repetitive operational work for small and medium businesses — starting with **human-in-the-loop email operations** (triage, company-knowledge-grounded reply drafting, and explicit approval before anything is sent).
+KENTARON is a multi-tenant B2B AI SaaS platform built to automate repetitive operational work for small and medium businesses — starting with **human-in-the-loop email operations** (company-knowledge-grounded reply drafting and explicit approval before anything is sent).
 
 > **Note on source visibility:** KENTARON is an active commercial product, so its production repository is kept private. This repository documents the architecture, engineering decisions, and UI — I am happy to walk through the live codebase during technical interviews.
 
@@ -43,7 +43,7 @@ flowchart LR
 - Production operations include automated backup scripts and restore-drill integrity checks.
 
 ### 5. Automated Testing & CI
-- **800+ automated `pytest` tests** running in GitHub Actions CI covering multi-tenant isolation, authentication, config validation, migration idempotency, and AI reply-drafting behavior.
+- **1,000+ automated `pytest` tests** running in GitHub Actions CI covering multi-tenant isolation, authentication, config validation, migration idempotency, and AI reply-drafting behavior.
 
 ---
 
@@ -56,7 +56,7 @@ flowchart LR
 | **Frontend** | Next.js 16, React 19, TypeScript, Tailwind CSS v4, Framer Motion |
 | **Auth & Security** | PyJWT, Argon2 (`pwdlib`), `cryptography`, Caddy security headers |
 | **Infrastructure** | Docker, Docker Compose, Caddy (automatic TLS), SQLite / PostgreSQL-ready |
-| **Quality & CI** | Pytest (800+ tests), GitHub Actions, ESLint |
+| **Quality & CI** | Pytest (1,000+ tests), GitHub Actions, ESLint |
 
 ---
 
@@ -72,5 +72,5 @@ flowchart LR
 
 ## Author
 
-**Christos Vatistas** — Founder & Solo Developer  
+**Christos Vatistas** — AI Software Engineer, KENTARON (independent project)  
 [GitHub](https://github.com/trickefog12) · [LinkedIn](https://www.linkedin.com/in/christos-vatistas-9b4862274/)
